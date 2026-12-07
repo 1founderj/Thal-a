@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#17131f">
+  <title>A Special Night to Celebrate</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 28px 18px;
+      color: #fffaf2;
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(circle at 15% 15%, rgba(246, 174, 112, .20), transparent 30%),
+        radial-gradient(circle at 85% 80%, rgba(180, 111, 156, .20), transparent 32%),
+        linear-gradient(145deg, #17131f, #282033 55%, #171923);
+      overflow-x: hidden;
+    }
+    .card {
+      width: min(100%, 680px);
+      position: relative;
+      padding: clamp(30px, 7vw, 58px);
+      text-align: center;
+      border: 1px solid rgba(255,255,255,.16);
+      border-radius: 28px;
+      background: rgba(255,255,255,.075);
+      box-shadow: 0 24px 80px rgba(0,0,0,.35);
+      backdrop-filter: blur(12px);
+      animation: rise .8s ease-out both;
+    }
+    .eyebrow {
+      margin: 0 0 18px;
+      color: #f2c79e;
+      font: 600 12px/1.4 Arial, sans-serif;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+    }
+    .icon { font-size: 46px; margin-bottom: 14px; }
+    h1 {
+      margin: 0 auto 18px;
+      max-width: 560px;
+      font-size: clamp(34px, 7vw, 58px);
+      line-height: 1.06;
+      font-weight: 500;
+      letter-spacing: -.035em;
+    }
+    .intro {
+      margin: 0 auto 22px;
+      max-width: 510px;
+      color: #f5d7bd;
+      font: 600 18px/1.55 Arial, sans-serif;
+    }
+    .message {
+      margin: 0 auto;
+      max-width: 510px;
+      color: rgba(255,250,242,.88);
+      font: 16px/1.85 Arial, sans-serif;
+    }
+    .divider {
+      width: 58px;
+      height: 1px;
+      margin: 28px auto;
+      background: linear-gradient(90deg, transparent, #e9b88e, transparent);
+    }
+    .details {
+      display: inline-block;
+      margin-top: 2px;
+      padding: 13px 22px;
+      border: 1px solid rgba(242,199,158,.48);
+      border-radius: 999px;
+      color: #ffe2c4;
+      font: 600 13px Arial, sans-serif;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+    .footer {
+      margin: 26px 0 0;
+      color: #f2c79e;
+      font-size: 20px;
+    }
+    .sparkle {
+      position: absolute;
+      color: rgba(255,220,180,.75);
+      animation: twinkle 2.8s ease-in-out infinite;
+      pointer-events: none;
+    }
+    .s1 { top: 10%; left: 9%; font-size: 18px; }
+    .s2 { top: 18%; right: 10%; font-size: 13px; animation-delay: .8s; }
+    .s3 { bottom: 13%; left: 12%; font-size: 14px; animation-delay: 1.3s; }
+    .s4 { bottom: 17%; right: 9%; font-size: 20px; animation-delay: .4s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes twinkle { 0%,100% { opacity: .35; transform: scale(.85); } 50% { opacity: 1; transform: scale(1.2); } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <span class="sparkle s1">✦</span>
+    <span class="sparkle s2">✧</span>
+    <span class="sparkle s3">✧</span>
+    <span class="sparkle s4">✦</span>
+
+    <p class="eyebrow">A little celebration at the hostel</p>
+    <div class="icon" aria-hidden="true">🎉</div>
+    <h1>Tonight, we have a special reason to celebrate!</h1>
+    <p class="intro">It's the birthday of our lovely breakfast team member! ❤️</p>
+    <p class="message">
+      We'd love to invite all our guests to join us for a special evening
+      at the hostel bar, with board games, cards, music, laughter and,
+      most importantly, great company.
+      <br><br>
+      It's a wonderful opportunity to celebrate her birthday, show her
+      how much we appreciate her and enjoy a fun night together as one
+      big travel family.
+    </p>
+    <div class="divider"></div>
+    <div class="details">Tonight · At the hostel bar</div>
+    <p class="footer">See you all there! 🍻🎲❤️</p>
+  </main>
+</body>
+</html>
